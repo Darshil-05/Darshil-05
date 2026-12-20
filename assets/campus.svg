@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="202" viewBox="0 0 1080 202" role="img">
+<title>Campus</title>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8.5" cy="8.5" r="1.35" fill="#4c5250"/></pattern>
+<pattern id="screen" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.75" cy="2.75" r="1.1" fill="#161818"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#171A19" stroke-width="2"/></pattern></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1078" height="200" fill="#191C1C" stroke="#3A403F" stroke-width="2" rx="15"/><rect x="14" y="13" width="177" height="177" fill="url(#dots)"/><path d="M191 28V174" stroke="#3a403f" stroke-width="1.5"/><g transform="translate(104 101) scale(1.2)" stroke="#0d100f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-37 -4V23Q-6 51 36 24V-4" fill="#e9e5d8"/>
+<path d="M-34 19Q-2 36 34 15V24Q-3 51 -34 23Z" fill="url(#screen)" stroke="none"/>
+<path d="M-36 0L2 22 36 5V-7Z" fill="#171b19"/>
+<path d="M-60 -14L-1 -46 62 -15 1 15Z" fill="#ff753d"/>
+<path d="M-60 -14V-6L1 23V15Z" fill="#D9582A"/>
+<path d="M1 15V23L62 -7V-15Z" fill="#b74923"/>
+<path d="M0 -16L45 -2V24" fill="none" stroke="#141616" stroke-width="6"/>
+<path d="M0 -16L45 -2V24" fill="none" stroke="#f5f1e7" stroke-width="2.5"/>
+<ellipse cx="0" cy="-16" rx="6" ry="3.8" fill="#f5f1e7" stroke-width="2"/>
+<path d="M39 48L42 29H48L54 47Z" fill="#ff713c"/><circle cx="45" cy="25" r="6" fill="#f9efdf"/></g><text x="221" y="57" font-weight="700" font-size="36" fill="#F6F2E8" letter-spacing="-1.3">Campus Placement</text><text x="221" y="95" font-weight="600" font-size="21" fill="#FF9369" >Flutter / Firebase Messaging / Provider</text><text x="221" y="136" font-weight="400" font-size="24" fill="#D2D3CC" >Students can follow hiring rounds, check shortlists</text><text x="221" y="167" font-weight="400" font-size="24" fill="#D2D3CC" >and get reminders before application deadlines.</text><path transform="translate(1026 47)" d="M-13 13L13 -13M-11 -13H13V11" fill="none" stroke="#FF713C" stroke-width="4"/></svg>

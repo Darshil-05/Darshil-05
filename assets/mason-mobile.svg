@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="289" viewBox="0 0 680 289" role="img">
+<title>Mason Mobile</title>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8.5" cy="8.5" r="1.35" fill="#4c5250"/></pattern>
+<pattern id="screen" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.75" cy="2.75" r="1.1" fill="#161818"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#171A19" stroke-width="2"/></pattern></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="678" height="287" fill="#191C1C" stroke="#3A403F" stroke-width="2" rx="15"/><g transform="translate(75 75) scale(0.97)" stroke="#0d100f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-54 15L0 -11 54 15V28L0 55 -54 28Z" fill="#bebeb1"/>
+<path d="M-54 15L0 -11 54 15 0 42Z" fill="#F6F2E8"/><path d="M0 42V55L54 28V15Z" fill="url(#screen)"/>
+<path d="M-54 -7L0 -33 54 -7V6L0 33 -54 6Z" fill="#bebeb1"/>
+<path d="M-54 -7L0 -33 54 -7 0 20Z" fill="#F6F2E8"/><path d="M0 20V33L54 6V-7Z" fill="url(#screen)"/>
+<path d="M-54 -29L0 -55 54 -29V-16L0 11 -54 -16Z" fill="#d85224"/>
+<path d="M-54 -29L0 -55 54 -29 0 -2Z" fill="#FF783F"/><path d="M0 -2V11L54 -16V-29Z" fill="url(#screen)"/>
+<path d="M-12 -34L-22 -29 -12 -23M12 -34L22 -29 12 -23M4 -38L-4 -20" fill="none" stroke-width="4"/></g><text x="151" y="66" font-weight="700" font-size="37" fill="#F6F2E8" letter-spacing="-1.3">Mason for Flutter</text><text x="151" y="104" font-weight="600" font-size="22" fill="#FF9369" >Dart / Mason / Riverpod</text><text x="32" y="174" font-weight="400" font-size="28" fill="#D2D3CC" >Generate a project or add a feature with a</text><text x="32" y="213" font-weight="400" font-size="28" fill="#D2D3CC" >controller, a model and separate mobile</text><text x="32" y="252" font-weight="400" font-size="28" fill="#D2D3CC" >and web views.</text><path transform="translate(626 54)" d="M-13 13L13 -13M-11 -13H13V11" fill="none" stroke="#FF713C" stroke-width="4"/></svg>

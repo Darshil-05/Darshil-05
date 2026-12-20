@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" role="img">
+<title>Banner Mobile Still</title>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8.5" cy="8.5" r="1.35" fill="#4c5250"/></pattern>
+<pattern id="screen" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.75" cy="2.75" r="1.1" fill="#161818"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#171A19" stroke-width="2"/></pattern></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}.cursor{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="678" height="418" fill="#191C1C" stroke="#3A403F" stroke-width="2" rx="15"/><rect x="379" y="16" width="285" height="280" fill="url(#dots)"/><g transform="translate(528 152) scale(0.83)"><circle cx="7" cy="10" r="142" fill="#FF6F36"/>
+<path d="M-133 -12A142 142 0 0 0 147 34L147 14Q35 116 -133 -12" fill="url(#screen)" opacity=".75"/>
+<g fill="none" stroke="#aaaFA6" stroke-width="1.4">
+<path d="M-158 -111h20m-10 -10v20M144 -111h20m-10 -10v20M-158 132h20m-10 -10v20M144 132h20m-10 -10v20"/>
+</g>
+<g class="orbit"><circle cy="10" cx="7" r="155" fill="none" stroke="#E3DDCA" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="1 9"/>
+<path d="M-148 10a155 155 0 0 1 19 -74M162 10a155 155 0 0 1 -19 74" fill="none" stroke="#EEE9D9" stroke-width="2"/>
+<rect x="-152" y="6" width="8" height="8" fill="#f4f1e3"/><rect x="158" y="6" width="8" height="8" fill="#FF713C"/></g><g class="float"><g transform="rotate(-8)" stroke="#101211" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<!-- radio antenna -->
+<path d="M46 -56L71 -105" stroke="#141716" stroke-width="10"/><path d="M46 -56L71 -105" stroke="#EEE9DB" stroke-width="4"/>
+<circle cx="72" cy="-108" r="12" fill="#ff723c"/><circle cx="69" cy="-111" r="4" fill="#fff1d2" stroke="none"/>
+<g fill="#f4f0e4">
+<path d="M-64 63Q-92 52 -112 97C-123 129 -98 140 -76 113L-57 86Z"/>
+<path d="M57 65Q85 46 113 90C128 119 103 135 80 114L53 85Z"/>
+<path d="M-66 61C-76 104 -48 149 -8 149Q48 151 64 98L65 61Z"/>
+</g>
+<path d="M-65 70Q-61 96 21 90Q34 123 4 146Q63 140 63 77Z" stroke="none" fill="#afaFA2"/>
+<path d="M43 91Q41 125 20 139L38 130Q57 116 62 90Z" stroke="none" fill="url(#screen)"/>
+<path d="M-95 80L-78 89M92 77L77 88M-102 90L-85 99M100 87L85 98" stroke-width="4"/>
+<path d="M-26 148L-24 154Q0 161 21 153L24 145" fill="#ff713c"/>
+<rect x="-121" y="-29" width="45" height="65" rx="16" fill="#ff713c"/>
+<path d="M-102 -35Q-96 -76 -47 -77L42 -77Q101 -76 103 -29L103 25Q100 70 49 75L-49 75Q-105 73 -105 26Z" fill="#F6F2E8"/>
+<path d="M56 -73Q101 -69 101 -22V24Q98 68 49 72H-55Q-80 72 -93 53Q-79 63 -48 62H17Q73 58 74 16V-30Q73 -59 56 -73Z" fill="#b2b5a9" stroke="none"/>
+<path d="M68 -65Q95 -57 98 -26V30Q94 67 45 70H12Q80 62 79 8V-28Q79 -52 68 -65Z" stroke="none" fill="url(#screen)"/>
+<rect x="-94" y="-52" width="162" height="105" rx="41" fill="#151918" stroke-width="4"/>
+<path d="M-82 -20Q-76 -43 -49 -43L-12 -43Z" fill="#373d3a" stroke="none"/>
+<g transform="translate(-12 0)"><g class="blink" stroke="none" fill="#ff854d">
+<rect x="-44" y="-19" width="17" height="37" rx="8.5"/><rect x="25" y="-19" width="17" height="37" rx="8.5"/></g>
+<path d="M-12 19Q-2 29 9 19" fill="none" stroke="#f6efd9" stroke-width="4"/></g>
+<rect x="81" y="-31" width="40" height="68" rx="14" fill="#ff713c"/>
+<path d="M105 -17V23M95 -13V19" stroke-width="4"/>
+<path d="M-60 -64H-32" stroke-width="3"/>
+<circle cx="35" cy="-64" r="3" stroke="none" fill="#181916"/>
+<circle cx="47" cy="-64" r="3" stroke="none" fill="#181916"/>
+<path d="M-30 126H10" stroke="none"/>
+</g><g transform="translate(-12 93) scale(1.5833333333333333)" fill="#101211"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></g></g></g><g transform="translate(38 39) scale(1.375)" fill="#FF713C"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></g><text x="85" y="65" font-weight="600" font-size="22" fill="#F6F2E8" letter-spacing="2.5" class="mono">FLUTTER DEVELOPER</text><text x="34" y="165" font-weight="700" font-size="96" fill="#F6F2E8" letter-spacing="-5">Darshil</text><text x="34" y="256" font-size="96" font-weight="700" letter-spacing="-5" fill="#F6F2E8">Patel<tspan fill="#FF713C">.</tspan></text><text x="38" y="353" font-weight="700" font-size="31" fill="#FF713C" class="mono">&gt;</text><svg x="73" y="321" width="536" height="46" overflow="hidden" class="line0" opacity="1"><text x="0" y="32" font-weight="400" font-size="26" fill="#D2D3CC" class="mono" textLength="528" lengthAdjust="spacingAndGlyphs">I build apps that talk to robots.</text><rect class="cursor" x="0" y="7" width="4" height="30" fill="#FF713C"/></svg><svg x="73" y="321" width="536" height="46" overflow="hidden" class="line1" opacity="0"><text x="0" y="32" font-weight="400" font-size="26" fill="#D2D3CC" class="mono" textLength="528" lengthAdjust="spacingAndGlyphs">I bring voice control to Flutter.</text><rect class="cursor" x="0" y="7" width="4" height="30" fill="#FF713C"/></svg><svg x="73" y="321" width="424" height="46" overflow="hidden" class="line2" opacity="0"><text x="0" y="32" font-weight="400" font-size="26" fill="#D2D3CC" class="mono" textLength="416" lengthAdjust="spacingAndGlyphs">I run ML models on mobile.</text><rect class="cursor" x="0" y="7" width="4" height="30" fill="#FF713C"/></svg></svg>
