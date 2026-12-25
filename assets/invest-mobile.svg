@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="289" viewBox="0 0 680 289" role="img">
+<title>Investment Tracker</title>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8.5" cy="8.5" r="1.35" fill="#4c5250"/></pattern>
+<pattern id="screen" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="2.75" cy="2.75" r="1.1" fill="#161818"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#171A19" stroke-width="2"/></pattern></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="678" height="287" fill="#191C1C" stroke="#3A403F" stroke-width="2" rx="15"/><g transform="translate(75 75) scale(0.97)" stroke="#0d100f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-53" y="-43" width="106" height="87" rx="8" fill="#f6f2e8"/>
+    <path d="M-53 -24H53V-35Q53 -43 45 -43H-45Q-53 -43 -53 -35Z" fill="#ff753d"/>
+    <path d="M-44 -33h1m9 0h1m9 0h1" stroke-width="5"/>
+    <path d="M-38 30V13H-23V30ZM-9 30V1H6V30ZM20 30V-11H35V30Z" fill="#ff753d"/>
+    <path d="M-40 30H40" stroke-width="4"/>
+    <path d="M-37 4L-21 -11L-14 -6L-5 -16" fill="none" stroke-width="4"/></g><text x="151" y="66" font-weight="700" font-size="37" fill="#F6F2E8" letter-spacing="-1.3">Investment Tracker</text><text x="151" y="104" font-weight="600" font-size="22" fill="#FF9369" >Flutter / Dart / MongoDB</text><text x="32" y="174" font-weight="400" font-size="28" fill="#D2D3CC" >Track stocks, mutual funds and real</text><text x="32" y="213" font-weight="400" font-size="28" fill="#D2D3CC" >estate in one Android app, with a</text><text x="32" y="252" font-weight="400" font-size="28" fill="#D2D3CC" >separate view for each asset class.</text><path transform="translate(626 54)" d="M-13 13L13 -13M-11 -13H13V11" fill="none" stroke="#FF713C" stroke-width="4"/></svg>

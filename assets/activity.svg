@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="345" viewBox="0 0 1080 345" role="img">
-<title>10 public repositories, 81 contributions on 46 days through December 2026</title>
+<title>3 public repositories, 75 contributions on 42 days through December 2026</title>
 <defs>
 <pattern id="area" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(35)">
   <path d="M0 0V7" stroke="#FF713C" stroke-width="3" opacity=".42"/>
@@ -7,12 +7,12 @@
 </defs>
 <style>text{font-family:Arial,Helvetica,sans-serif}.trace{animation:reveal 2.1s ease-out both}@keyframes reveal{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.trace{animation:none}}</style>
 <rect x="1" y="1" width="1078" height="343" rx="15" fill="#191C1C" stroke="#3A403F" stroke-width="2"/>
-<text x="180" y="63" text-anchor="middle" fill="#F6F2E8" font-size="47" font-weight="700">10</text>
+<text x="180" y="63" text-anchor="middle" fill="#F6F2E8" font-size="47" font-weight="700">3</text>
 <text x="180" y="98" text-anchor="middle" fill="#D2D3CC" font-size="22" font-weight="400">Public repos</text>
-<text x="540" y="63" text-anchor="middle" fill="#FF9369" font-size="47" font-weight="700">81</text>
+<text x="540" y="63" text-anchor="middle" fill="#FF9369" font-size="47" font-weight="700">75</text>
 <text x="540" y="98" text-anchor="middle" fill="#D2D3CC" font-size="22" font-weight="400">Contributions</text>
 <path d="M360 32v66" stroke="#3A403F" stroke-width="2"/>
-<text x="900" y="63" text-anchor="middle" fill="#F6F2E8" font-size="47" font-weight="700">46</text>
+<text x="900" y="63" text-anchor="middle" fill="#F6F2E8" font-size="47" font-weight="700">42</text>
 <text x="900" y="98" text-anchor="middle" fill="#D2D3CC" font-size="22" font-weight="400">Active days</text>
 <path d="M720 32v66" stroke="#3A403F" stroke-width="2"/>
 <text x="72" y="137" text-anchor="start" fill="#D2D3CC" font-size="20" font-weight="600">Cumulative contributions</text>
@@ -20,15 +20,15 @@
 <path d="M72 282.0H1027" stroke="#464B49" stroke-dasharray="4 5"/>
 <text x="59" y="289.0" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">0</text>
 <path d="M72 223.0H1027" stroke="#464B49" stroke-dasharray="4 5"/>
-<text x="59" y="230.0" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">45</text>
+<text x="59" y="230.0" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">40</text>
 <path d="M72 164.0H1027" stroke="#464B49" stroke-dasharray="4 5"/>
-<text x="59" y="171.0" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">90</text>
-<path d="M72 282H72.0V280.69H84.22V278.07H88.59V276.76H89.46V275.44H147.95V274.13H151.44V272.82H154.06V271.51H154.93V267.58H156.68V263.64H159.29V258.4H250.08V254.47H253.57V247.91H265.79V245.29H284.13V242.67H293.73V241.36H295.47V240.04H296.35V237.42H301.58V236.11H304.2V234.8H310.31V233.49H313.81V232.18H317.3V230.87H318.17V229.56H319.92V228.24H326.03V226.93H326.9V225.62H357.45V224.31H441.26V223.0H449.11V217.76H456.97V216.44H457.84V211.2H463.08V209.89H465.7V208.58H467.44V207.27H468.32V205.96H469.19V204.64H476.17V203.33H504.98V200.71H530.3V198.09H533.79V192.84H782.58V190.22H838.44V187.6H844.55V183.67H845.43V182.36H846.3V178.42H847.17V175.8H1027V282H72Z" fill="url(#area)"/>
-<path d="M72 282H72.0V280.69H84.22V278.07H88.59V276.76H89.46V275.44H147.95V274.13H151.44V272.82H154.06V271.51H154.93V267.58H156.68V263.64H159.29V258.4H250.08V254.47H253.57V247.91H265.79V245.29H284.13V242.67H293.73V241.36H295.47V240.04H296.35V237.42H301.58V236.11H304.2V234.8H310.31V233.49H313.81V232.18H317.3V230.87H318.17V229.56H319.92V228.24H326.03V226.93H326.9V225.62H357.45V224.31H441.26V223.0H449.11V217.76H456.97V216.44H457.84V211.2H463.08V209.89H465.7V208.58H467.44V207.27H468.32V205.96H469.19V204.64H476.17V203.33H504.98V200.71H530.3V198.09H533.79V192.84H782.58V190.22H838.44V187.6H844.55V183.67H845.43V182.36H846.3V178.42H847.17V175.8H1027" fill="none" stroke="#FF713C" stroke-width="2" stroke-linejoin="round"/>
-<path class="trace" d="M72 282H72.0V280.69H84.22V278.07H88.59V276.76H89.46V275.44H147.95V274.13H151.44V272.82H154.06V271.51H154.93V267.58H156.68V263.64H159.29V258.4H250.08V254.47H253.57V247.91H265.79V245.29H284.13V242.67H293.73V241.36H295.47V240.04H296.35V237.42H301.58V236.11H304.2V234.8H310.31V233.49H313.81V232.18H317.3V230.87H318.17V229.56H319.92V228.24H326.03V226.93H326.9V225.62H357.45V224.31H441.26V223.0H449.11V217.76H456.97V216.44H457.84V211.2H463.08V209.89H465.7V208.58H467.44V207.27H468.32V205.96H469.19V204.64H476.17V203.33H504.98V200.71H530.3V198.09H533.79V192.84H782.58V190.22H838.44V187.6H844.55V183.67H845.43V182.36H846.3V178.42H847.17V175.8H1027" fill="none" stroke="#FF713C" stroke-width="4" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
-<circle cx="1027" cy="175.8" r="6" fill="#F6F2E8" stroke="#101211" stroke-width="2"/>
-<text x="80.73" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2024</text>
-<text x="400.23" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2025</text>
-<text x="718.85" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2026</text>
+<text x="59" y="171.0" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">80</text>
+<path d="M72 282H72.0V280.52H84.17V277.57H88.51V276.1H89.38V274.62H147.6V273.15H151.08V271.68H153.68V270.2H154.55V265.77H249.27V261.35H252.75V253.97H264.91V251.03H283.16V248.07H292.72V246.6H294.46V245.12H295.33V242.18H300.54V240.7H303.15V239.22H309.23V237.75H312.71V236.28H316.18V234.8H317.05V233.32H318.79V231.85H324.87V230.38H325.74V228.9H356.15V227.43H439.58V225.95H447.4V220.05H455.22V218.57H461.3V217.1H463.91V215.62H465.64V214.15H466.51V212.68H467.38V211.2H474.33V209.72H503.01V206.78H834.96V203.82H841.04V199.4H841.91V197.93H842.78V193.5H1022.66V174.32H1024.39V172.85H1025.26V171.38H1027V282H72Z" fill="url(#area)"/>
+<path d="M72 282H72.0V280.52H84.17V277.57H88.51V276.1H89.38V274.62H147.6V273.15H151.08V271.68H153.68V270.2H154.55V265.77H249.27V261.35H252.75V253.97H264.91V251.03H283.16V248.07H292.72V246.6H294.46V245.12H295.33V242.18H300.54V240.7H303.15V239.22H309.23V237.75H312.71V236.28H316.18V234.8H317.05V233.32H318.79V231.85H324.87V230.38H325.74V228.9H356.15V227.43H439.58V225.95H447.4V220.05H455.22V218.57H461.3V217.1H463.91V215.62H465.64V214.15H466.51V212.68H467.38V211.2H474.33V209.72H503.01V206.78H834.96V203.82H841.04V199.4H841.91V197.93H842.78V193.5H1022.66V174.32H1024.39V172.85H1025.26V171.38H1027" fill="none" stroke="#FF713C" stroke-width="2" stroke-linejoin="round"/>
+<path class="trace" d="M72 282H72.0V280.52H84.17V277.57H88.51V276.1H89.38V274.62H147.6V273.15H151.08V271.68H153.68V270.2H154.55V265.77H249.27V261.35H252.75V253.97H264.91V251.03H283.16V248.07H292.72V246.6H294.46V245.12H295.33V242.18H300.54V240.7H303.15V239.22H309.23V237.75H312.71V236.28H316.18V234.8H317.05V233.32H318.79V231.85H324.87V230.38H325.74V228.9H356.15V227.43H439.58V225.95H447.4V220.05H455.22V218.57H461.3V217.1H463.91V215.62H465.64V214.15H466.51V212.68H467.38V211.2H474.33V209.72H503.01V206.78H834.96V203.82H841.04V199.4H841.91V197.93H842.78V193.5H1022.66V174.32H1024.39V172.85H1025.26V171.38H1027" fill="none" stroke="#FF713C" stroke-width="4" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"/>
+<circle cx="1027" cy="171.38" r="6" fill="#F6F2E8" stroke="#101211" stroke-width="2"/>
+<text x="80.69" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2024</text>
+<text x="398.73" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2025</text>
+<text x="715.91" y="321" text-anchor="middle" fill="#B6BBB5" font-size="19" font-weight="400">2026</text>
 <text x="1027" y="321" text-anchor="end" fill="#B6BBB5" font-size="19" font-weight="400">Dec 2026</text>
 </svg>

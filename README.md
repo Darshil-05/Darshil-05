@@ -11,30 +11,27 @@ I build Android and iOS apps with Flutter. I’m especially interested in what h
 
 At Kody Technolab, I used Dart isolates to move ML inference off the UI thread in a robot assistant app. **Throughput rose from 4 to 15 FPS (3.75×) with zero dropped frames.** I also integrated speech recognition, text-to-speech and WebSocket commands so people could ask the robot questions and tell it where to go.
 
+<!-- projects:start -->
+
 ## Featured repositories
 
 <a href="https://github.com/Darshil-05/Campus_Placement_App">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/campus-mobile.svg">
-    <img width="100%" src="./assets/campus.svg" alt="Campus Placement — Flutter, Firebase Messaging and Provider. Students can track hiring rounds, shortlists and deadlines. Open repository.">
+    <img width="100%" src="./assets/campus.svg" alt="Campus Placement — Track recruitment rounds, shortlists and deadlines with Flutter and Firebase Messaging.">
   </picture>
 </a>
 
-<a href="https://github.com/Darshil-05/mason">
+<a href="https://github.com/Darshil-05/Investment-Tracker-App">
   <picture>
-    <source media="(max-width: 700px)" srcset="./assets/mason-mobile.svg">
-    <img width="100%" src="./assets/mason.svg" alt="Mason for Flutter — Dart templates for projects and features, with separate mobile and web views. Open repository.">
+    <source media="(max-width: 700px)" srcset="./assets/invest-mobile.svg">
+    <img width="100%" src="./assets/invest.svg" alt="Investment Tracker — A Flutter app for stocks, mutual funds and real estate.">
   </picture>
 </a>
 
-<a href="https://github.com/Darshil-05/internship_project">
-  <picture>
-    <source media="(max-width: 700px)" srcset="./assets/home-mobile.svg">
-    <img width="100%" src="./assets/home.svg" alt="Smart Home Controls — TV remote, music search and local weather in Flutter, built during my Helium Automation internship. Open repository.">
-  </picture>
-</a>
+**Inside the code** · [Placement notifications](https://github.com/Darshil-05/Campus_Placement_App/blob/main/charusat_recruitment/lib/notification_service.dart) · [Investment dashboard](https://github.com/Darshil-05/Investment-Tracker-App/blob/main/flut/lib/Screens/HomePageScreen.dart)
 
-**Inside the code** · [Placement notifications](https://github.com/Darshil-05/Campus_Placement_App/blob/main/charusat_recruitment/lib/notification_service.dart) · [Mason setup hook](https://github.com/Darshil-05/mason/blob/master/project/hooks/post_gen.dart) · [TV remote UI](https://github.com/Darshil-05/internship_project/blob/main/internship/lib/tvremote.dart)
+<!-- projects:end -->
 
 ## Professional projects
 
